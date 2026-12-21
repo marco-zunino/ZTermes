@@ -36,3 +36,7 @@ ZTermes is distributed under the GUST Font License (GFL). See [GUST-FONT-LICENSE
 ## Author
 
 Marco Zunino
+
+## Download
+
+[Download the latest release of ZTermes](https://github.com/marco-zunino/ZTermes/releases/latest)
